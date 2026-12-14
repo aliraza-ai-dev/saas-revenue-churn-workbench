@@ -1,0 +1,17 @@
+[
+  {
+    "scenario_name": "Baseline",
+    "churn_add": 0.0,
+    "seat_mult": 1.0
+  },
+  {
+    "scenario_name": "Budget Freeze",
+    "churn_add": 0.05,
+    "seat_mult": 0.9
+  },
+  {
+    "scenario_name": "Downturn + Seat Cut",
+    "churn_add": 0.12,
+    "seat_mult": 0.78
+  }
+]
